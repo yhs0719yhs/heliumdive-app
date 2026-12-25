@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local / test artifacts
+tests/live_results/
+*.log
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/**/build/
+*.apk
+
+# iOS
+ios/build/
+ios/HeliumDive.xcodeproj/
+ios/*.ipa
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+DerivedData/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keys and personal files
+*.jks
+*.keystore
+*.p12
+.env
+link.json
+memory.json
+settings.json

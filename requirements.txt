@@ -1,0 +1,11 @@
+PySide6_Essentials==6.12.1
+mcp==2.4.0
+mss==10.2.0
+pillow==13.0.0
+numpy==2.5.5
+sounddevice==0.5.6
+websockets==17.4
+keyring==25.7.0
+cryptography==51.0.1
+uiautomation==2.0.29
+uvicorn==0.58.0

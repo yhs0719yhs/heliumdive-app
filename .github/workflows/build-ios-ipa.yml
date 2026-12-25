@@ -1,0 +1,46 @@
+name: Build HeliumDive iOS IPA
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_ish:
+        description: "Link OpenMinis/ish-arm64 static libraries + Alpine rootfs + ISHPipeSession"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
+
+jobs:
+  build-ipa:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 16
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Install build tools
+        run: |
+          brew install xcodegen
+          if [[ "${{ github.event.inputs.build_ish }}" == "true" ]]; then
+            brew install meson ninja llvm lld libarchive
+          fi
+
+      - name: Build unsigned HeliumDive.ipa for SideStore
+        env:
+          BUILD_ISH: ${{ github.event.inputs.build_ish == 'true' && '1' || '0' }}
+        run: |
+          chmod +x ios/scripts/build_ipa.sh
+          ./ios/scripts/build_ipa.sh
+
+      - name: Upload HeliumDive.ipa artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HeliumDive-iOS-unsigned
+          path: ios/HeliumDive.ipa
+          retention-days: 14

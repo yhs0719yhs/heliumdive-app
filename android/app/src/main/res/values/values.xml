@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hands">지시한 일을 하는 동안 화면을 보고 대신 눌러 줍니다. 화면 사진은 사용자의 Antigravity 계정을 통해 Google로 전송됩니다. 지시하지 않을 때는 화면을 보내지 않습니다. 볼륨 내리기를 빠르게 두 번 누르면 바로 멈춥니다.</string>
+    <color name="paper">#1D2126</color>
+    <color name="accent">#F2B84B</color>
+    <style name="Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/paper</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+    </style>
+    <style name="Invisible" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>
