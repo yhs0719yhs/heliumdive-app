@@ -1,5 +1,7 @@
 # HeliumDive
 
+[한국어](README.md) | [English](README.en.md)
+
 글이나 말로 시키면 화면을 보면서 Windows PC를 대신 조작하는 앱입니다.
 
 - 화면 판단과 조작: 기본은 OpenCode의 무료 모델 `opencode/deepseek-v4.1-flash-free`(OpenCode CLI `opencode`를 통해), 설정에서 Gemini Helium(Antigravity CLI `agy`를 통해)으로 바꿀 수 있습니다. 어느 쪽이든 요청은 그 CLI가 보내고, 앱은 공식 인터페이스인 ACP와 MCP로만 연결합니다. 설정에 TypeSafe 키를 넣으면 뻔한 판단은 더 빠른 Jev가 먼저 합니다.
@@ -167,6 +169,10 @@ Gemini Live는 90초 동안 조용하면 꺼집니다. 화면을 지켜보는 �
 ## 안드로이드 폰
 
 폰 자체를 조작하는 앱입니다. APK 파일은 저장소에 없으므로 직접 만들어야 합니다. 만들기와 설치, 사용법은 [android/README.md](android/README.md)에 있습니다. PC의 트레이 메뉴 "폰으로 음성 키 보내기"에 폰에 뜬 6자리 번호를 넣으면 Gemini 음성 키가 폰으로 갑니다.
+
+## iOS (준비 중)
+
+iOS 프로젝트(`ios/`)와 수동 빌드 워크플로(`.github/workflows/build-ios-ipa.yml`)는 있지만 아직 준비 중인 상태입니다. 실기기에서 확인하지 않았고, 앱스토어를 포함한 어떤 곳에도 배포하지 않았습니다. 구조와 빌드 방법 같은 개발 메모는 [ios/README.md](ios/README.md)에 있습니다.
 
 ## 문제가 생기면
 
